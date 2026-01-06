@@ -1,0 +1,1 @@
+ESLint `no-public-constructor` rule. The rule loaded from eslint-rules/ dir in this demo boiler-plate project.
